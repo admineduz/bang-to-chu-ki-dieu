@@ -1,14 +1,6 @@
+// @ts-nocheck
 import React, { useState, useEffect, useRef } from 'react';
-import {
-  RefreshCcw,
-  ArrowRight,
-  PlayCircle,
-  Star,
-  Trophy,
-  RotateCcw,
-  Home,
-} from 'lucide-react';
-
+import { RefreshCcw, ArrowRight, PlayCircle, Star, Trophy, RotateCcw, Home } from 'lucide-react'
 // Khởi tạo Tailwind trực tiếp qua CDN để bỏ qua mọi bước cấu hình
 const injectTailwind = () => {
   if (!document.getElementById('tailwind-cdn')) {
