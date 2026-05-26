@@ -522,7 +522,6 @@ export default function App() {
               ref={displayCanvasRef}
               width={CANVAS_WIDTH}
               height={CANVAS_HEIGHT}
-              {/* 2. Xóa 'object-cover' để tọa độ chuột khớp hoàn toàn 1:1 với điểm vẽ */}
               className="absolute inset-0 w-full h-full cursor-crosshair touch-none"
               onMouseDown={handleStart}
               onMouseMove={handleMove}
