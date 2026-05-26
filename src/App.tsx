@@ -501,12 +501,29 @@ export default function App() {
             </button>
           </div>
 
-          <div className="relative border-4 border-slate-200 rounded-2xl sm:rounded-3xl bg-white shadow-inner overflow-hidden aspect-video w-full flex-grow min-h-[200px]">
+          {/* <div className="relative border-4 border-slate-200 rounded-2xl sm:rounded-3xl bg-white shadow-inner overflow-hidden aspect-video w-full flex-grow min-h-[200px]">
             <canvas
               ref={displayCanvasRef}
               width={CANVAS_WIDTH}
               height={CANVAS_HEIGHT}
               className="absolute inset-0 w-full h-full cursor-crosshair touch-none object-cover"
+              onMouseDown={handleStart}
+              onMouseMove={handleMove}
+              onMouseUp={handleEnd}
+              onMouseOut={handleEnd}
+              onTouchStart={handleStart}
+              onTouchMove={handleMove}
+              onTouchEnd={handleEnd}
+            /> */}
+
+          {/* 1. Xóa 'flex-grow', thêm 'mx-auto' để căn giữa và giữ chuẩn tỷ lệ 16:9 */}
+          <div className="relative border-4 border-slate-200 rounded-2xl sm:rounded-3xl bg-white shadow-inner overflow-hidden aspect-video w-full min-h-[200px] mx-auto">
+            <canvas
+              ref={displayCanvasRef}
+              width={CANVAS_WIDTH}
+              height={CANVAS_HEIGHT}
+              {/* 2. Xóa 'object-cover' để tọa độ chuột khớp hoàn toàn 1:1 với điểm vẽ */}
+              className="absolute inset-0 w-full h-full cursor-crosshair touch-none"
               onMouseDown={handleStart}
               onMouseMove={handleMove}
               onMouseUp={handleEnd}
