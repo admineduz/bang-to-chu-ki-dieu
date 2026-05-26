@@ -265,7 +265,7 @@ export default function App() {
       }
     }
 
-    const threshold = isWordMode ? 0.75 : 0.8;
+    const threshold = isWordMode ? 0.55 : 0.6;
     if (targetCount > 0 && coverCount / targetCount > threshold) {
       triggerWin();
     }
